@@ -147,3 +147,50 @@ body {
 .card-creator span {
     color: var(--accent-color-1);
 }
+
+/*Skills*/
+.skills {
+    margin-top: 1rem;
+}
+
+.skill-name {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.skill-desc {
+    margin-left: .4rem;
+}
+
+.container-bar {
+    max-width: 100px;
+    background-color: #ddd;
+    padding: 5px 2.5px;
+    border-radius: 1rem;
+    margin-left: 1rem;
+}
+
+
+
+.proficiency-bar {
+    text-align: right;
+    color: whitesmoke;
+}
+
+.profPerc {
+    font-weight: 700;
+    position: relative;
+    right: 10%;
+}
+
+.english {
+    width: 75%;
+    background-color: #8fff00;
+    border-radius: 1rem;
+}
+
+.program {
+    width: 45%;
+    background-color: #ff8955;
+    border-radius: 1rem;
+}
